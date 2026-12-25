@@ -1,0 +1,6 @@
+{
+  "name": "InstaSave Pro",
+  "description": "Download your authorized Instagram photos and videos via official OAuth, save directly to Gallery with MediaStore, and manage media offline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

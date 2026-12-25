@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">InstaSave Pro</string>
+    <string name="brand_tagline">Official Media Vault</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_downloader">Download</string>
+    <string name="nav_gallery">Gallery</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="oauth_connect_title">Connect Instagram</string>
+    <string name="oauth_connect_subtitle">Sign in securely through official Instagram OAuth. Your password is never seen or stored.</string>
+    <string name="oauth_connect_button">Connect Account</string>
+    <string name="oauth_logout_button">Log Out</string>
+    <string name="oauth_setup_guide_title">Official Instagram OAuth Setup</string>
+
+    <string name="direct_url_title">Authorized Media URL</string>
+    <string name="direct_url_hint">Paste direct HTTPS photo or video URL</string>
+    <string name="direct_url_action">Download</string>
+
+    <string name="section_photos">Photos</string>
+    <string name="section_videos">Videos</string>
+    <string name="section_history">History</string>
+    <string name="action_download">Download</string>
+    <string name="action_downloaded">Saved</string>
+    <string name="action_share">Share</string>
+    <string name="action_open">Open</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_refresh">Refresh</string>
+
+    <string name="notification_channel_downloads">Media Downloads</string>
+    <string name="notification_channel_downloads_desc">Progress and completion alerts for saved photos and videos</string>
+
+    <string name="policy_notice_title">Authorized Access Only</string>
+    <string name="policy_notice_body">InstaSave Pro only accesses media authorized by your connected Instagram account via official APIs or direct HTTPS media links you have permission to save. Private accounts are never scraped and passwords are never collected.</string>
+
+    <string name="cd_app_logo">InstaSave Pro logo</string>
+    <string name="cd_profile_avatar">Instagram profile picture</string>
+    <string name="cd_media_preview">Media preview</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_play_pause">Play or pause video</string>
+    <string name="cd_mute_toggle">Toggle audio mute</string>
+    <string name="cd_share_media">Share downloaded media</string>
+    <string name="cd_open_media">Open downloaded media</string>
+    <string name="cd_delete_media">Delete downloaded media</string>
+</resources>
